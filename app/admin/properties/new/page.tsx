@@ -586,6 +586,7 @@ export default function NewPropertyPage() {
         builder_name: formData.builder_name || null,
         // Admin-only
         cp_slab: formData.cp_slab || null,
+        approval_status: "approved",
       });
 
       if (insertError) throw insertError;

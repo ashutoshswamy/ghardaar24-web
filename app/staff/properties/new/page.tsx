@@ -580,6 +580,7 @@ export default function StaffNewPropertyPage() {
         litigation: formData.litigation,
         // Builder/Developer
         builder_name: formData.builder_name || null,
+        approval_status: "approved",
       });
 
       if (insertError) throw insertError;
