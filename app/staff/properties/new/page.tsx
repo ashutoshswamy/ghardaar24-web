@@ -2,7 +2,7 @@
 
 import { useState, useRef, useEffect } from "react";
 import { useRouter } from "next/navigation";
-import { supabaseAdmin as supabase } from "@/lib/supabase";
+import { supabaseStaff as supabase } from "@/lib/staff-auth";
 import {
   Upload,
   X,

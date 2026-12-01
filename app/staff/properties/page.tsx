@@ -1,7 +1,8 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { supabaseAdmin as supabase, Property } from "@/lib/supabase";
+import type { Property } from "@/lib/supabase";
+import { supabaseStaff as supabase } from "@/lib/staff-auth";
 import { formatPrice } from "@/lib/utils";
 import { useStaffAuth } from "@/lib/staff-auth";
 import Link from "next/link";
